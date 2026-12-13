@@ -80,6 +80,7 @@ public class BIoskop001 {
     }
 }
 ```
+```java
 program results
 Amin     Budi
 Citra    Dewi
@@ -110,7 +111,7 @@ Penonton pada baris ke-1: Amin, Budi
 Penonton pada baris ke-2: Citra, Dewi
 Penonton pada baris ke-3: Eko, Fajar
 Penonton pada baris ke-4: Gita, Hadi
-
+```
 Experiment 1 Questions
 1. Must the elements of an array be filled sequentially, starting from index 0? 
 Explain!No. Array elements can be populated in any order, provided that the row and column indices used remain within the bounds of the array.
@@ -338,6 +339,7 @@ public class BIoskopwithscanner {
     }
 }
 ```
+```java
 program results
 masukan nama: zalian 
 masukan baris: 3
@@ -348,7 +350,7 @@ masukan baris: 4
 masukan kolom: 2
 Input penonton lainnya? (Y/N): n
 Experiment 2 Questions
-
+```
 1. Must the elements of an array be populated via a `Scanner` in sequential order, starting from index 0? Explain!
 No. Seats can be filled based on the row and column numbers entered by the user.
 For example, a user can directly fill the seat in the third row, second column, without needing to fill the preceding seats.
@@ -438,6 +440,7 @@ public class BioskopWithScanner {
     }
 }
 ```
+```java
 program results
 === MENU BIOSKOP ===
 1. Input data penonton
@@ -473,6 +476,7 @@ deijin  ***
 3. Exit
 Pilih menu: 3
 Program selesai.
+```
 
 3. Modify the program to handle row or column numbers that are out of bounds 
 (e.g., row 7 or column 0).
@@ -603,6 +607,7 @@ public class Numbers01 {
     }
 }
 ```
+```java
 program results
 [0, 0, 0, 0, 0]
 [0, 0, 0]
@@ -610,7 +615,7 @@ program results
 Panjang baris ke-1: 5
 Panjang baris ke-2: 3
 Panjang baris ke-3: 1
-
+```
 Experiment 3 Questions
 1. What is the function of `Arrays.toString()`?
 Arrays.toString() is used to display all elements of a one-dimensional array in the form of a String.
@@ -749,6 +754,7 @@ public class SIAKAD {
     }
 }
 ```
+```java
 program results
 Input nilai mahasiswa ke-1
 Nilai mata kuliah 1: 65
@@ -775,7 +781,7 @@ Rata-rata nilai setiap mata kuliah:
 Mata kuliah 1: 70.5
 Mata kuliah 2: 76.75
 Mata kuliah 3: 87.25
-
+```
 1. What if the number of students and the number of courses change? Modify the SIAKAD program so that the number of students and courses can be specified while the program is running.
 Hint: Use `Scanner` to read these two values, then create an array using `new int[numberOfStudents][numberOfCourses]`. Ensure that all loops use the `.length` property rather than fixed numerical values.
 ```java
@@ -835,6 +841,7 @@ public class SIAKAD {
     }
 }
 ```
+```java
 program results
 Jumlah mahasiswa: 2
 Jumlah mata kuliah: 2
@@ -848,7 +855,7 @@ Nilai mata kuliah 2: 75
 Rata-rata mahasiswa: 70.0
 Rata-rata mata kuliah ke-1: 70.5
 Rata-rata mata kuliah ke-2: 81.0
-
+```
 Discussion Question: In Code 20, the variable `totalPerSiswa` is declared inside the outer loop. What happens if the declaration is moved outside the loop? Explain using example values.
 If the declaration and initialization of `totalPerSiswa` are moved outside the loop without resetting its value, the total from the previous student will be included in the calculation for the next student.
 
@@ -929,6 +936,7 @@ public class tugas {
     }
 }
 ```
+```java
 === PROGRAM HASIL SURVEI ===
 
 Responden ke-1
@@ -1038,7 +1046,7 @@ Pertanyaan ke-6: 2.5
 
 === RATA-RATA KESELURUHAN ===
 Rata-rata survei: 2.6666666666666665
-
+```
 1. Mention two real-world situations that are suitable for modeling using a 2D array.
 The first example is a table of student grades.
 - Rows: students.
